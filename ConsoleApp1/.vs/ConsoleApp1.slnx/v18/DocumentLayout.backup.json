@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#sharp\\Assignment5\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B52D43D1-411B-4A08-8BBE-8A75C8DEDFC4}|ConsoleApp1\\ConsoleApp1.csproj|d:\\c#sharp\\assignment5\\consoleapp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52D43D1-411B-4A08-8BBE-8A75C8DEDFC4}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52D43D1-411B-4A08-8BBE-8A75C8DEDFC4}|ConsoleApp1\\ConsoleApp1.csproj|D:\\c#sharp\\Assignment5\\ConsoleApp1\\consoleapp1\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52D43D1-411B-4A08-8BBE-8A75C8DEDFC4}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52D43D1-411B-4A08-8BBE-8A75C8DEDFC4}|ConsoleApp1\\ConsoleApp1.csproj|D:\\c#sharp\\Assignment5\\ConsoleApp1\\consoleapp1\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52D43D1-411B-4A08-8BBE-8A75C8DEDFC4}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52D43D1-411B-4A08-8BBE-8A75C8DEDFC4}|ConsoleApp1\\ConsoleApp1.csproj|D:\\c#sharp\\Assignment5\\ConsoleApp1\\consoleapp1\\type.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52D43D1-411B-4A08-8BBE-8A75C8DEDFC4}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\type.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "D:\\c#sharp\\Assignment5\\ConsoleApp1\\ConsoleApp1\\Ticket.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Ticket.cs",
+              "ToolTip": "D:\\c#sharp\\Assignment5\\ConsoleApp1\\ConsoleApp1\\Ticket.cs",
+              "RelativeToolTip": "ConsoleApp1\\Ticket.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAIwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T00:09:25.33Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "D:\\c#sharp\\Assignment5\\ConsoleApp1\\ConsoleApp1\\Seat.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Seat.cs",
+              "ToolTip": "D:\\c#sharp\\Assignment5\\ConsoleApp1\\ConsoleApp1\\Seat.cs",
+              "RelativeToolTip": "ConsoleApp1\\Seat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T00:20:26.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Type.cs",
+              "DocumentMoniker": "D:\\c#sharp\\Assignment5\\ConsoleApp1\\ConsoleApp1\\Type.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Type.cs",
+              "ToolTip": "D:\\c#sharp\\Assignment5\\ConsoleApp1\\ConsoleApp1\\Type.cs",
+              "RelativeToolTip": "ConsoleApp1\\Type.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T00:12:28.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#sharp\\Assignment5\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "D:\\c#sharp\\Assignment5\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T00:06:35.772Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
